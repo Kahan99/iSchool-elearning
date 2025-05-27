@@ -1,0 +1,123 @@
+/* Quiz Generator Styling */
+.quiz-container { 
+    max-width: 800px; 
+    margin: 40px auto; 
+    background: #f8f9fa; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+    padding: 2rem; 
+}
+.quiz-title { 
+    color: #007bff; 
+    font-weight: 700; 
+    margin-bottom: 1.5rem; 
+    text-align: center; 
+}
+.quiz-form label { 
+    font-weight: 500; 
+    color: #007bff; 
+    margin-top: 1rem; 
+    display: block; 
+}
+.quiz-form input[type="text"], .quiz-form input[type="number"] { 
+    width: 100%; 
+    margin-bottom: 1rem; 
+    padding: 0.8rem; 
+    border-radius: 4px; 
+    border: 1px solid #ddd; 
+}
+.quiz-form button { 
+    margin-top: 1.5rem; 
+    padding: 0.7rem 1.5rem; 
+    font-weight: 500; 
+}
+.question-block { 
+    margin-bottom: 2rem; 
+    background: #f9f9f9; 
+    padding: 1.2rem; 
+    border-radius: 8px; 
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05); 
+}
+.question-block p { 
+    font-weight: 600; 
+    color: #007bff; 
+    margin-bottom: 1rem; 
+}
+.result { 
+    text-align: center; 
+    font-size: 1.3rem; 
+    color: #28a745; 
+    margin-top: 2rem; 
+}
+.option-label { 
+    display: block; 
+    margin: 10px 0; 
+    padding: 12px; 
+    border: 1px solid #ddd; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    transition: all 0.2s ease; 
+}
+.option-label:hover { 
+    background-color: #f0f8ff; 
+    border-color: #bbd6fb; 
+}
+.error-banner { 
+    background-color: #ffecec; 
+    border-left: 4px solid #f44336; 
+    padding: 15px; 
+    margin-bottom: 20px; 
+    border-radius: 4px; 
+}
+.score-highlight { 
+    font-size: 2rem; 
+    color: #007bff; 
+    background: #f0f8ff; 
+    padding: 1rem; 
+    border-radius: 50%; 
+    width: 80px; 
+    height: 80px; 
+    text-align: center; 
+    margin: 0 auto 1rem; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+}
+.review-title { 
+    color: #007bff; 
+    text-align: center; 
+    margin-top: 2rem; 
+    font-weight: 600; 
+}
+.correct-answer { 
+    background-color: #d4edda; 
+    color: #155724; 
+}
+.wrong-answer { 
+    background-color: #f8d7da; 
+    color: #721c24; 
+}
+.answer-indicator { 
+    float: right; 
+    font-weight: bold; 
+}
+.topic-suggestions { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 8px; 
+    margin-top: 10px; 
+}
+.topic-btn { 
+    background: #f0f8ff; 
+    border: 1px solid #bbd6fb; 
+    border-radius: 20px; 
+    padding: 5px 12px; 
+    font-size: 0.9rem; 
+    cursor: pointer; 
+    transition: all 0.2s ease; 
+    margin-bottom: 5px;
+}
+.topic-btn:hover {
+    background: #e0f0ff;
+} 
